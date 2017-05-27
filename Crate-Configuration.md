@@ -1,4 +1,13 @@
-```crates {
+# Required Formula
+- crates
+  - crate id (this is the crate id the command info refers to)
+    - items (array of items following item format)
+    - name (display name of crate)
+    - type (type of crate interface)
+
+# Example Working Configuration (as of v1.0.0)
+```
+crates {
     command {
         items=[ #relatively self-explanatory item format
             {
@@ -95,4 +104,10 @@
         }
         type=Spinner
     }
-}```
+}
+```
+
+### Valid Crate Types
+- Spinner
+
+*More details about the item format can be found [here](https://github.com/codeHusky/HuskyCrates-Sponge/blob/master/NEW%20ITEM%20FORMAT.md).*
