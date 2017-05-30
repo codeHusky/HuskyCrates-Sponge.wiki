@@ -40,7 +40,8 @@ crates {
                     }
                     weight=1
                 }
-                id="minecraft:dirt"
+                id="minecraft:planks"
+                damage=3
                 lore=[
                     Speakerbox
                 ]
