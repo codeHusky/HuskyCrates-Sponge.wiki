@@ -8,7 +8,7 @@ https://www.youtube.com/watch?v=-H189_b-vMw
     - name (display name of crate)
     - type (type of crate interface)
 
-# Example Working Configuration (as of v1.0.0)
+# Example Working Configuration (as of v1.1.1)
 ```
 crates {
     command {
