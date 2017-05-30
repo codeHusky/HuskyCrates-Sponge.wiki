@@ -1,3 +1,6 @@
+# Explanation Video
+https://www.youtube.com/watch?v=-H189_b-vMw
+
 # Required Formula
 - crates
   - crate id (this is the crate id the command info refers to)
