@@ -6,7 +6,6 @@ To familiarize yourself with how HuskyCrates works first check out the [forum pa
 [<img src="http://i3.tietuku.com/61a6dcc398eec909.png">](https://forums.spongepowered.org/t/package-huskycrates-v1-1-0-beta-api-5-x-7-x-cratesreloaded-but-free-or-something/16433)[<img src="http://i.imgur.com/whYyguU.png">](https://github.com/codeHusky/HuskyCrates-Sponge/releases)[<img src="https://static-cdn.jtvnw.net/jtv_user_pictures/panel-40308662-image-263fdeab74ca1ee6-320-320.png">](http://discord.gg/FSETtcx)
 ***
 <img src="http://i.imgur.com/ZRN1RVN.png">
-<img src="http://i.imgur.com/7AoWt1I.png">
 
 ## Overview
 HuskyCrates are placed by the owner in set places, players are given keys which allow them to access to specific crates. With a key in hand a crate can be opened, here you will find the spinner view which scrolls through the items inside the crate. Depending on the weight (probability of receiving) of the item the player has a higher chance of getting something with a weight that is greater in value.
