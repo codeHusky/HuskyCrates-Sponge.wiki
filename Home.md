@@ -1,4 +1,4 @@
-# **<c>Welcome to HuskyCrates Wiki!</c>**
+# **Welcome to HuskyCrates Wiki!**
 
 To familiarize yourself with how HuskyCrates works first check out the [forum page](https://forums.spongepowered.org/t/package-huskycrates-v1-1-0-beta-api-5-x-7-x-cratesreloaded-but-free-or-something/16433). The plugin will let you know if you have an up-to-date release, so check your console in case you need to update.
 ***
