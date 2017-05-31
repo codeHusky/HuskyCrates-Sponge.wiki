@@ -57,7 +57,7 @@ Lastly close the brace `}` on the next line
 `id="minecraft:<item>"` or `id="<plugin>:<item>"`
 
 Give the item the proper identifier so that the plugin can properly give the user an item. If its a dud item, its common to just give `minecraft:dirt`
-### Lore
+### Lore `{{[{{`
 ```
 lore=[
 "<some text describing the item>"
@@ -65,7 +65,7 @@ lore=[
 ```
 
 Lore describes the item the user gets showing in the tooltip/hint when hovering over the item in the menu. Lore is completely optional. Because lore is an array `[]` you can have multiple lines, they must be inside their own quotes. Make sure you close your bracket at the end otherwise you'll get a mean error.
-### Name
+### Name `{{[{{`
 `name="<item name>"`
 
 Simply give the item a name, you can use color codes using the & symbol to color the names in the game log. Close your brace `}` after this like
@@ -74,11 +74,11 @@ Simply give the item a name, you can use color codes using the & symbol to color
 
 When closing a crate make sure you close the item array with a bracket `]`.
 
-### Name
+### Name `{{`
 `name="<crate name>"`
 
 Give your crate its displayed name, here you can give them colors using `&` symbol.
-## Crate Options
+## Crate Options `{{`
 Crates have many options including: keyID, particle1, particle2, spinnerOptions, type.
 
 `options {`
@@ -107,7 +107,7 @@ particle2 {
 
 Use this option to change the colors of the particles, minecraft only supports RGB colors, [click here to use the color picker](https://www.google.com/search?q=rgb+color+picker). Take the numbers from google and replace them in order.
 
-### Spinner Options
+### Spinner Options ``{{`
 
 ```
 spinnerOptions {
@@ -124,7 +124,7 @@ maxClickModifier and minClickModifier can allow your number of clicks to be rand
 
 **If you did an option make sure you close your brace `}` before type.**
 
-### Crate Types
+### Crate Types ``{{``
 `type=<view>`
 
 At the moment the only view is Spinner.
