@@ -1,7 +1,7 @@
 `Up to date for Version 1.1.1`
 ### [Item Explanation Video](https://www.youtube.com/watch?v=-H189_b-vMw&t=8m54s)
 
-
+[See an example config here](https://github.com/codeHusky/HuskyCrates-Sponge/wiki/Config-Example#item-description)
 
 # Starting Out 
 Your first line in the config is always going to be `crates {`. This basically tells the parser that its looking at a HuskyCrates Config.
