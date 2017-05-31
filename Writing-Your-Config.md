@@ -83,11 +83,11 @@ Crates have many options including: keyID, particle1, particle2, spinnerOptions,
 
 `options {`
 Add this after name to add any options.
-### KeyID
+### KeyID `{{{`
 `keyID="minecraft:<item>"` or `keyID="<plugin>:<item>"`
 
 Change the item given to the player to open this crate.
-### Particle Colors
+### Particle Colors `{{{`
 ```
 particle1 {
     color=[
@@ -107,7 +107,7 @@ particle2 {
 
 Use this option to change the colors of the particles, minecraft only supports RGB colors, [click here to use the color picker](https://www.google.com/search?q=rgb+color+picker). Take the numbers from google and replace them in order.
 
-### Spinner Options ``{{`
+### Spinner Options `{{{`
 
 ```
 spinnerOptions {
@@ -124,7 +124,7 @@ maxClickModifier and minClickModifier can allow your number of clicks to be rand
 
 **If you did an option make sure you close your brace `}` before type.**
 
-### Crate Types ``{{``
+### Crate Types `{{`
 `type=<view>`
 
 At the moment the only view is Spinner.
