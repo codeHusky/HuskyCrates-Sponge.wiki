@@ -1,3 +1,4 @@
+<img src="http://i.imgur.com/ZRN1RVN.png">
 `Up to date for Version 1.1.1`
 ### [Item Explanation Video](https://www.youtube.com/watch?v=-H189_b-vMw&t=8m54s)
 
