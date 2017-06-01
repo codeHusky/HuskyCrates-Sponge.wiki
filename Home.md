@@ -8,11 +8,13 @@ To familiarize yourself with how HuskyCrates works first check out the [forum pa
 <img src="http://i.imgur.com/ZRN1RVN.png">
 
 ## Overview
-HuskyCrates are placed by the owner in set places, players are given keys which allow them to access to specific crates. With a key in hand a crate can be opened, here you will find the spinner view which scrolls through the items inside the crate. Depending on the weight (probability of receiving) of the item the player has a higher chance of getting something with a weight that is greater in value.
+HuskyCrates are placed by the owner or players with permissions in set places, players are given keys which allow them to access to specific crates. With a key in hand a crate can be opened, here you will find the spinner view which scrolls through the items inside the crate. Depending on the weight (probability of receiving) of the item the player has a higher chance of getting something with a weight that is greater in value.
 
 Items can range from vanilla Minecraft items to items in plugins, *one important thing to note: not all items have been tested with HuskyCrates*, if you discover a plugin or item not playing nicely with HuskyCrates please report to codeHusky (Loki) on the forum or the Discord for more real time help. Items can be given through commands or as just an item, any vanilla minecraft item can be given either way; however, any plugin item must be given through a command. Items can also have overridden names and lore describing the item.
 
 The flagship look of HuskyCrates is the rotating particles around the crate, both particle streams are customizable through RGB coloring!
+
+If you have a problem head on over to the Discord! Sometimes your issue could be something simple, to save you and the rest of us time, join the discord to report your problem or a bug before making an issue if necessary.
 
 ## Installing
 Go to the releases and download the latest .jar file. Place this in your `mods` folder on your sponge server. A config builder is in the making and soon will be linked here, as for now you will have to write your own configs, be prepared as this requires a bit of patience and attention as you want to make sure it is properly written. It's suggested you go check out the example config so you know how everything works before you begin.  [Now its time for you to write your own config.](https://github.com/codeHusky/HuskyCrates-Sponge/wiki/Writing-Your-Config)
