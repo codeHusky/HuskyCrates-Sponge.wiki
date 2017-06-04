@@ -1,4 +1,4 @@
-`Up to date for Version 1.2.0`
+`Up to date for Version 1.2.1`
 # HuskyCrates Commands
 
 - `/crate chest <id> [player]`
@@ -12,6 +12,10 @@
 - `/crate keyAll <id> <amount>`
   - Gives keys to everyone on the server
   - Permission: `huskycrates.keyAll`
+
+- `/crate wand <id>`
+  - Gives you a wand, for use in turning entities into crates
+  - Permission: `huskycrates.wand`
 
 - `huskycrates.tester`
   - Gives access to placing, breaking and infinite key usage.
