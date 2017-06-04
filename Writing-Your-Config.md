@@ -5,7 +5,7 @@
 # **New features in the 1.2 configs**
 1. Where applicable, capital letters result in formatted text, lowercase have the formatting characters stripped resulting in plain white text. Options include:
 ```
-     %a - "a" or "an" depending on reward grammar
+%a - "a" or "an" depending on reward grammar
 %R / %r - Reward name
 %C / %c - Crate name
 %P / %p - Player name
