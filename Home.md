@@ -3,7 +3,7 @@
 To familiarize yourself with how HuskyCrates' features first check out the [forum page](https://forums.spongepowered.org/t/package-huskycrates-v1-1-0-beta-api-5-x-7-x-cratesreloaded-but-free-or-something/16433). The plugin will let you know if you have an up-to-date release, so check your console in case you need to update.
 ***
 ### Quick Links
-[<img src="http://i3.tietuku.com/61a6dcc398eec909.png">](https://forums.spongepowered.org/t/package-huskycrates-v1-1-0-beta-api-5-x-7-x-cratesreloaded-but-free-or-something/16433)[<img src="http://i.imgur.com/whYyguU.png">](https://github.com/codeHusky/HuskyCrates-Sponge/releases)[<img src="https://static-cdn.jtvnw.net/jtv_user_pictures/panel-40308662-image-263fdeab74ca1ee6-320-320.png">](http://discord.gg/FSETtcx)
+[<img src="http://i3.tietuku.com/61a6dcc398eec909.png" width="225px">](https://forums.spongepowered.org/t/package-huskycrates-v1-1-0-beta-api-5-x-7-x-cratesreloaded-but-free-or-something/16433)[<img src="http://i.imgur.com/whYyguU.png" width="225px">](https://github.com/codeHusky/HuskyCrates-Sponge/releases)[<img src="https://static-cdn.jtvnw.net/jtv_user_pictures/panel-40308662-image-263fdeab74ca1ee6-320-320.png" width="225px">](http://discord.gg/FSETtcx)
 ***
 <img src="http://i.imgur.com/ZRN1RVN.png">
 
