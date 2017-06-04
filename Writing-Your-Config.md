@@ -1,14 +1,51 @@
 <img src="http://i.imgur.com/ZRN1RVN.png">
 
-`Up to date for Version 1.1.1`
+`Up to date for Version 1.2.0`
+
+# **New features in the 1.2 configs**
+1. Where applicable, capital letters result in formatted text, lowercase have the formatting characters stripped resulting in plain white text. Options include:
+```
+     %a - "a" or "an" depending on reward grammar
+%R / %r - Reward name
+%C / %c - Crate name
+%P / %p - Player name
+%K / %k - Key name
+```
+***
+2. Lang options include overrides for the language used by default. The lang option can be used in three different places, over the whole entire plugin, inside an entire crate, or inside a specific item. If you wanted to have an entire crate to use custom lang but wanted a specific item to have its own, simply place the lang inside of huskydata and it will override the crate's. The three places langs can be places are as shown: 
+
+<img src="http://i.imgur.com/K3y2bgS.png">
+
+The lang option has four different overrides
+
+`prefix = "<>"`
+
+The prefix is before the entire reward message, in front of the >>. **Prefixes must end with a space before closing the quotes.**
+
+`rewardMessage = "<>"`
+
+The rewardMessage, obviously the message used to describe the reward given to the player. You can use all formatting in the first new feature to give your custom messages the same formatting as the default messages.
+
+`rewardAnnounceMessage = "<>"`
+
+Same as rewardMessage, but a public announcement to players on the server.
+
+*At the moment this is unusable until reward announcements are implemented, this can be set but won't do anything until version 1.3.*
+
+`noKeyMessage = "<>"`
+
+Message to the character to tell them they don't have a key for the specific crate. This wouldn't make sense to have on an item, so there's no reason to have one on an item.
+
+***
+
 ### [Item Explanation Video](https://www.youtube.com/watch?v=-H189_b-vMw&t=8m54s)
 
 [See an example config here](https://github.com/codeHusky/HuskyCrates-Sponge/wiki/Config-Example)
 
-# Starting Out 
+# **Starting Out**
 Your first line in the config is always going to be `crates {`. This basically tells the parser that its looking at a HuskyCrates Config.
 Your next line will include the name of your crate `<name of crate> {`. You can have as many crates as you want, which include as many items as you want inside of them with their own configurations.
-# Items `{{`
+# **Items** `{{`
 Your item is an array; therefore, you must have `[]` between your lines. To initialize items for your crate, on the next line 
 ```
 items=[ 
@@ -28,7 +65,7 @@ This is *absolutely necessary* to run your configs under version 1. Each item mu
 
 This is an optional item value for damage.
 
-## Huskydata `{{[{`
+## **Huskydata** `{{[{`
 ```
 huskydata {
     reward {
@@ -48,13 +85,23 @@ There are two requirements for a command:
 Secondly the optional field `treatAsSingle=true` allows you to still have the original grammar for the item just stating the item name and not the number given, in addition you can use `overrideRewardName=<"string">` to use a name other than the default item name.
 
 Lastly you'll need to close the brace `}` on the next line.
+
+### NBT Tags `{{[{{`
+```
+nbt {
+    your_fancy_tag = <your_fancy_value>
+}
+```
+
+To use NBT tags with husky crates simply put all the necessary tags in the proper format either being strings, integers, doubles, floats, ids, etc. NBT is inside of huskydata but *not* inside of rewards.
+
 ### Weight (Probability) `{{[{{`
 `weight=<decimal number>`
 
 This determines the probability of a player getting an item in a crate, this is so you can make items that are naturally more rare harder to get from the crate. 
 
 Lastly close the brace `}` on the next line
-
+***
 ### ID `{{[{{`
 `id="minecraft:<item>"` or `id="<plugin>:<item>"`
 
