@@ -1,8 +1,8 @@
 <img src="http://i.imgur.com/ZRN1RVN.png">
 
-`Up to date for Version 1.2.0`
+`Up to date for Version 1.2.1`
 
-# **New features in the 1.2 configs**
+# **New features in the 1.2.0 configs**
 1. Where applicable, capital letters result in formatted text, lowercase have the formatting characters stripped resulting in plain white text. Options include:
 ```
 %a - "a" or "an" depending on reward grammar
