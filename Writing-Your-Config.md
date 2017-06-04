@@ -86,15 +86,6 @@ Secondly the optional field `treatAsSingle=true` allows you to still have the or
 
 Lastly you'll need to close the brace `}` on the next line.
 
-### NBT Tags `{{[{{`
-```
-nbt {
-    your_fancy_tag = <your_fancy_value>
-}
-```
-
-To use NBT tags with husky crates simply put all the necessary tags in the proper format either being strings, integers, doubles, floats, ids, etc. NBT is inside of huskydata but *not* inside of rewards.
-
 ### Weight (Probability) `{{[{{`
 `weight=<decimal number>`
 
@@ -102,6 +93,18 @@ This determines the probability of a player getting an item in a crate, this is 
 
 Lastly close the brace `}` on the next line
 ***
+
+### NBT Tags `{{[{{`
+```
+nbt {
+    your_fancy_tag {
+        your_fancy_feild = <your_fancy_value>\
+    }
+}
+```
+
+To use NBT tags with husky crates simply put all the necessary tags in the proper format either being strings, integers, doubles, floats, ids, etc.
+
 ### ID `{{[{{`
 `id="minecraft:<item>"` or `id="<plugin>:<item>"`
 
