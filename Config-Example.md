@@ -1,27 +1,36 @@
-`Updated for Version 1.1.1`
+`Updated for Version 1.2.0`
 ```
 crates {
     command {
-        items=[ #relatively self-explanatory item format
+        items=[
             {
                 count=1
                 formatversion=1
                 huskydata {
-                    reward {
-                        command="give %p minecraft:diamond 10"
-                        overrideRewardName="Diamond Box"
-                        type=command
+                    lang {
+                        rewardAnnounceMessage="%p got a pretty neat %r from %c!"
+                        rewardMessage="Holy crap its %a %r."
                     }
-                    weight=1
+                    reward {
+                        overrideRewardName="Secret Diamond Box"
+                        type=item
+                    }
+                    weight=1000
                 }
-                id="minecraft:stone"
+                id="minecraft:spawn_egg"
                 lore=[
-                    "10 Minecraft Diamond"
+                    spoopy
                 ]
-                name="Diamond Box"
+                name=eggy
+                nbt {
+                    EntityTag {
+                        id=cow
+                    }
+                }
             },
             {
                 count=2
+                damage=3
                 formatversion=1
                 huskydata {
                     reward {
@@ -31,7 +40,6 @@ crates {
                     weight=1
                 }
                 id="minecraft:planks"
-                damage=3
                 lore=[
                     Speakerbox
                 ]
@@ -72,11 +80,18 @@ crates {
                 name=trash
             }
         ]
+        lang {
+            noKeyMessage="This isn't a plebian level crate."
+            rewardAnnounceMessage="%p won %a %r from the best crate ever!"
+            # optional
+            rewardMessage="You won %a %r from the best crate ever"
+        }
         name="§3Command Crate"
-        options {#optional configuration
-            keyID="minecraft:dirt" # Custom crate key ID, must be valid or will cause issues.
+        options {
+            # optional
+            keyID="minecraft:dirt"
             particle1 {
-                color=[# red,green,blue
+                color=[
                     0,
                     255,
                     0
@@ -90,14 +105,24 @@ crates {
                 ]
             }
         }
-        spinnerOptions { #this whole block is entirely optional
-            dampening=1.025 #Overrides the dampening from the default (1.05)
-            maxClickModifier=3 #min and max are not both required, note that if not defined they will default to zero.
-            maxClicks=100 #overrides the maxClicks from the default (45)
+        spinnerOptions {
+            # optional
+            # default (1.05)
+            dampening=1.025
+            # default is zero for min and max
+            maxClickModifier=3
+            # default 45
+            maxClicks=100
             minClickModifier=-3
         }
         type=Spinner
     }
+}
+lang {
+    noKeyMessage="You need a key for this %c..."
+    prefix="&4CRATE "
+    rewardAnnounceMessage="%p won %a %r from a neato %c!"
+    rewardMessage="Wow you won %a %r from a fancy %C!"
 }
 ```
 # Item Description
