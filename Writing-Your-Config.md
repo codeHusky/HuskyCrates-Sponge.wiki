@@ -35,6 +35,8 @@ Same as rewardMessage, but a public announcement to players on the server.
 `noKeyMessage = "<>"`
 
 Message to the character to tell them they don't have a key for the specific crate. This wouldn't make sense to have on an item, so there's no reason to have one on an item.
+***
+3. NBT Tags! These are pretty self explanatory! (join the discord if you don't know what you're doing and we can probably help you)
 
 ***
 
