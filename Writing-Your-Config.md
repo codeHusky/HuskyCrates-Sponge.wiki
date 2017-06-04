@@ -94,7 +94,7 @@ This determines the probability of a player getting an item in a crate, this is 
 Lastly close the brace `}` on the next line
 ***
 
-### NBT Tags `{{[{{`
+### NBT Tags `{{[{`
 ```
 nbt {
     your_fancy_tag {
@@ -105,11 +105,11 @@ nbt {
 
 To use NBT tags with husky crates simply put all the necessary tags in the proper format either being strings, integers, doubles, floats, ids, etc.
 
-### ID `{{[{{`
+### ID `{{[{`
 `id="minecraft:<item>"` or `id="<plugin>:<item>"`
 
 Give the item the proper identifier so that the plugin can properly give the user an item. If its a dud item, its common to just give `minecraft:dirt`
-### Lore `{{[{{`
+### Lore `{{[{`
 ```
 lore=[
 "<some text describing the item>"
@@ -117,7 +117,7 @@ lore=[
 ```
 
 Lore describes the item the user gets showing in the tooltip/hint when hovering over the item in the menu. Lore is completely optional. Because lore is an array `[]` you can have multiple lines, they must be inside their own quotes. Make sure you close your bracket at the end otherwise you'll get a mean error.
-### Name `{{[{{`
+### Name `{{[{`
 `name="<item name>"`
 
 Simply give the item a name, you can use color codes using the & symbol to color the names in the game log. Close your brace `}` after this like
