@@ -1,4 +1,4 @@
-`Updated for Version 1.2.0`
+`Updated for Version 1.2.1`
 ```
 crates {
     command {
