@@ -24,7 +24,7 @@ crates {
                 name=eggy
                 nbt {
                     EntityTag {
-                        id=cow
+                        id=Cow
                     }
                 }
             },
