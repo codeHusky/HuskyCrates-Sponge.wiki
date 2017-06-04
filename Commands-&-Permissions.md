@@ -8,3 +8,6 @@
 - `/crate key <id> [player] [amount]`
   - Gives the appropriate key item
   - Permission: `huskycrates.key`
+
+- `huskycrates.tester`
+  - Gives access to placing, breaking and infinite key usage.
