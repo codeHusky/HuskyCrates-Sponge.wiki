@@ -16,6 +16,7 @@
 - `/crate wand <id>`
   - Gives you a wand, for use in turning entities into crates
   - Permission: `huskycrates.wand`
+    - <img src="http://i.imgur.com/pPkFe0A.png">
 
 - `huskycrates.tester`
   - Gives access to placing, breaking and infinite key usage.
