@@ -45,6 +45,9 @@ Message to the character to tell them they don't have a key for the specific cra
 [See an example config here](https://github.com/codeHusky/HuskyCrates-Sponge/wiki/Config-Example)
 
 # **Starting Out**
+
+**Very important:** Please make sure you save your config in UTF-8 encoding the *first* time you save! It will prevent a lot of potential problems for your config.
+
 Your first line in the config is always going to be `crates {`. This basically tells the parser that its looking at a HuskyCrates Config.
 Your next line will include the name of your crate `<name of crate> {`. You can have as many crates as you want, which include as many items as you want inside of them with their own configurations.
 # **Items** `{{`
@@ -190,6 +193,8 @@ maxClickModifier and minClickModifier can allow your number of clicks to be rand
 At the moment the only view is Spinner.
 
 After this close your brace `}`. From here you can either start another crate or close the config with another brace `}`.
+
+**Very important:** Please make sure you save your config in UTF-8 encoding the *first* time you save! It will prevent a lot of potential problems for your config.
 
 If you made it here you successfully built a HuskyCrates config! Now that you have your config built check out the commands page in the sidebar if you haven't already. Go test your config, if you run into any problems make sure you check your syntax to make sure you didn't leave a brace or bracket without a friend or forgot a comma between items. The server console can help you in finding these issues as well by indicating the line in the config and the issue it has with it.
 
