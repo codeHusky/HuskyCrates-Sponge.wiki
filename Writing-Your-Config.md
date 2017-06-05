@@ -141,6 +141,12 @@ Add this after name to add any options.
 `keyID="minecraft:<item>"` or `keyID="<plugin>:<item>"`
 
 Change the item given to the player to open this crate.
+
+### CrateBlockID `{{{`
+`keyID="minecraft:<Block>"`
+
+Changes the valid block for a crate to be placed with.
+
 ### Particle Colors `{{{`
 ```
 particle1 {
