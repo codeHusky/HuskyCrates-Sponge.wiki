@@ -59,7 +59,7 @@ items=[
 ### Count `{{[{`
 `count=<int>`
 
-Your count dictates how many times the item will appear overall in the slider view, if all items are set to 1 then all items will appear equally.
+Your count dictates how many are given to a player at the time of rewarding.
 ### Format Version `{{[{`
 `formatversion=1`
 
