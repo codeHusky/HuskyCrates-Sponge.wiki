@@ -105,7 +105,7 @@ Lastly close the brace `}` on the next line
 ```
 nbt {
     your_fancy_tag {
-        your_fancy_feild = <your_fancy_value>\
+        your_fancy_feild = <your_fancy_value>
     }
 }
 ```
