@@ -1,4 +1,7 @@
 `Updated for Version 1.2.1`
+[Download for config example](https://drive.google.com/open?id=0B9SAShULWc5VeEoyeEIxUDdNNkk)
+
+It's recommended that you download this instead of copying it in your text editor mostly because of encoding problems. UTF-8 is *required* for HOCON.
 ```
 crates {
     command {
@@ -86,7 +89,7 @@ crates {
             # optional
             rewardMessage="You won %a %r from the best crate ever"
         }
-        name="§3Command Crate"
+        name="&3Command Crate"
         options {
             # optional
             keyID="minecraft:dirt"
