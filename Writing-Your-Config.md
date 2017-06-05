@@ -96,7 +96,7 @@ Lastly you'll need to close the brace `}` on the next line.
 
 This determines the probability of a player getting an item in a crate, this is so you can make items that are naturally more rare harder to get from the crate. 
 
-*Note: This is a possible location for lang if you want to give a single item its own reward messages.
+*Note: This is a possible location for lang if you want to give a single item its own reward messages.*
 
 Lastly close the brace `}` on the next line
 ***
