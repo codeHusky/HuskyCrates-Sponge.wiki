@@ -12,7 +12,7 @@
 %K / %k - Key name
 ```
 ***
-2. Lang options include overrides for the language used by default. The lang option can be used in three different places, over the whole entire plugin, inside an entire crate, or inside a specific item. If you wanted to have an entire crate to use custom lang but wanted a specific item to have its own, simply place the lang inside of huskydata and it will override the crate's. The three places langs can be places are as shown: 
+2. Lang options include overrides for the language used by default. The lang option can be used in three different places, over the whole entire plugin, inside an entire crate, or inside a specific item. If you wanted to have an entire crate to use custom lang but wanted a specific item to have its own, simply place the lang inside of huskydata and it will override the crate's. The three places langs can be placed are as shown: 
 
 <img src="http://i.imgur.com/K3y2bgS.png">
 
@@ -96,6 +96,8 @@ Lastly you'll need to close the brace `}` on the next line.
 
 This determines the probability of a player getting an item in a crate, this is so you can make items that are naturally more rare harder to get from the crate. 
 
+*Note: This is a possible location for lang if you want to give a single item its own reward messages.
+
 Lastly close the brace `}` on the next line
 ***
 
@@ -135,6 +137,9 @@ When closing a crate make sure you close the item array with a bracket `]`.
 `name="<crate name>"`
 
 Give your crate its displayed name, here you can give them colors using `&` symbol.
+
+*Note: Anywhere inside {{ you can place lang options in case you want crate specific reward messages or no key messages.*
+
 ## Crate Options `{{`
 Crates have many options including: keyID, particle1, particle2, spinnerOptions, type.
 
