@@ -153,7 +153,7 @@ Add this after name to add any options.
 Change the item given to the player to open this crate.
 
 ### CrateBlockID `{{{`
-`keyID="minecraft:<Block>"`
+`crateBlockID="minecraft:<Block>"`
 
 Changes the valid block for a crate to be placed with.
 
