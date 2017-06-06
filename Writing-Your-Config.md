@@ -126,6 +126,17 @@ lore=[
 ```
 
 Lore describes the item the user gets showing in the tooltip/hint when hovering over the item in the menu. Lore is completely optional. Because lore is an array `[]` you can have multiple lines, they must be inside their own quotes. Make sure you close your bracket at the end otherwise you'll get a mean error.
+
+### Enchants `{{[{`
+
+```
+enchants {
+    <enchantment>=<int>
+}
+```
+
+Simply put, place this in any item you want enchanted with the type of enchantment and the level.
+
 ### Name `{{[{`
 `name="<item name>"`
 
