@@ -135,7 +135,7 @@ enchants {
 }
 ```
 
-Simply put, place this in any item you want enchanted with the type of enchantment and the level.
+Simply put, place this in any item you want enchanted with the type of enchantment and the level. Of course, this is optional.
 
 ### Name `{{[{`
 `name="<item name>"`
