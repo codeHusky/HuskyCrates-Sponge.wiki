@@ -1,6 +1,8 @@
 `Updated for Version 1.2.3`
 [Download for config example](https://drive.google.com/open?id=0B9SAShULWc5VeEoyeEIxUDdNNkk)
 
+Check our [Known Issues page](https://github.com/codeHusky/HuskyCrates-Sponge/wiki/Known-Issues) to know of any common issues before they become an issue for you!
+
 It's recommended that you download this instead of copying it in your text editor mostly because of encoding problems. UTF-8 is *required* for HOCON.
 ```
 crates {
