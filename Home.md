@@ -22,3 +22,6 @@ Check our [Known Issues page](https://github.com/codeHusky/HuskyCrates-Sponge/wi
 
 ## Installing
 Go to the releases and download the latest .jar file. Place this in your `mods` folder on your sponge server. A config builder is in the making and soon will be linked here, as for now you will have to write your own configs, be prepared as this requires a bit of patience and attention as you want to make sure it is properly written. It's suggested you go check out the example config so you know how everything works before you begin.  [Now its time for you to write your own config.](https://github.com/codeHusky/HuskyCrates-Sponge/wiki/Writing-Your-Config)
+
+## Already running an old HuskyCrates release?
+If you are running a 0.x.x HuskyCrates release you must convert your config with the [ConfigConverter](https://github.com/codeHusky/HuskyCrates-ConfigConverter/releases) to use any releases 1.x.x+
