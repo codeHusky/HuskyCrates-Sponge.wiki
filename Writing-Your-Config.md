@@ -1,6 +1,6 @@
 <img src="http://i.imgur.com/ZRN1RVN.png">
 
-`Up to date for Version 1.2.3`
+`Up to date for Version 1.3.0`
 
 # **New features in the 1.2.0 configs**
 1. Where applicable, capital letters result in formatted text, lowercase have the formatting characters stripped resulting in plain white text. Options include:
@@ -208,7 +208,15 @@ maxClickModifier and minClickModifier can allow your number of clicks to be rand
 ### Crate Types `{{`
 `type=<view>`
 
-At the moment the only view is Spinner.
+There are two view types, `spinner` and the `roulette` view.
+
+*Spinner View* - Traditional HuskyCrates view, similar to CS:GO case. Items scroll randomly until an item is picked, spinner [view is customizable](https://github.com/codeHusky/HuskyCrates-Plugin/wiki/Writing-Your-Config/#spinner-options)
+
+<img src="http://i.imgur.com/FvcjkZm.png" width=350>
+
+*Roulette View* - Basically works like a roulette, you have 10 seconds to make a selection, weight still affects how often items appear.
+
+<img src="http://i.imgur.com/MkGcvmF.png" width=350>
 
 After this close your brace `}`. From here you can either start another crate or close the config with another brace `}`.
 
