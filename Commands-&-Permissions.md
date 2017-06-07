@@ -1,4 +1,4 @@
-`Up to date for Version 1.2.3`
+`Up to date for Version 1.3.0`
 # HuskyCrates Commands
 
 - `/crate chest <id> [player]`
