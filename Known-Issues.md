@@ -1,6 +1,6 @@
 `Up to date for Version 1.3.0`
 
-### Inventory Tweaks Dump
+### Inventory Tweaks Dupe
 
 At the moment any server running Inventory Tweaks will cause HuskyCrates to not load. This will most likely always be an issue as its not possible to stop Inventory Tweaks from interfacing with HuskyCrates UI. If you want to use HuskyCrates on your server Inventory Tweaks *must* be removed.
 
