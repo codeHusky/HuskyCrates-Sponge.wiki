@@ -210,7 +210,7 @@ maxClickModifier and minClickModifier can allow your number of clicks to be rand
 
 There are two view types, `spinner` and the `roulette` view.
 
-*Spinner View* - Traditional HuskyCrates view, similar to CS:GO case. Items scroll randomly until an item is picked, spinner [view is customizable](https://github.com/codeHusky/HuskyCrates-Plugin/wiki/Writing-Your-Config/#spinner-options)
+*Spinner View* - Traditional HuskyCrates view, similar to CS:GO case. Items scroll randomly until an item is picked, spinner [view is customizable](https://github.com/codeHusky/HuskyCrates-Plugin/wiki/Writing-Your-Config#spinner-options-)
 
 <img src="http://i.imgur.com/FvcjkZm.png" width=350>
 
