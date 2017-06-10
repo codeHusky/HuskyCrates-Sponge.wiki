@@ -52,39 +52,39 @@ Check our [Known Issues page](https://github.com/codeHusky/HuskyCrates-Sponge/wi
 
 Your first line in the config is always going to be `crates {`. This basically tells the parser that its looking at a HuskyCrates Config.
 Your next line will include the name of your crate `<name of crate> {`. You can have as many crates as you want, which include as many items as you want inside of them with their own configurations.
-# **Items** `{{`
+# **Items** `crates{ crate_id {items=[] } }`
 Your item is an array; therefore, you must have `[]` between your lines. To initialize items for your crate, on the next line 
 ```
 items=[ 
 {
 ```
-### Count `{{[{`
+### Count `crates{ crate_id {items=[ {} ] } }`
 `count=<int>`
 
 Your count dictates how many are given to a player at the time of rewarding.
-### Format Version `{{[{`
+### Format Version `crates{ crate_id{ items=[ {} ] } }`
 `formatversion=1`
 
 This is *absolutely necessary* to run your configs under version 1. Each item must include this.
 
-### Damage `{{[{`
+### Damage `crates{ crate_id{ items=[ {} ] } }`
 `damage=<int>`
 
 This is an optional item value for damage.
 
-## **Huskydata** `{{[{`
+## **Huskydata** `crates{ crate_id{ items=[ {} ] } }`
 ```
 huskydata {
     reward {
 ```
 **Inside husky data you have *two options* for rewards.** 
-### 1. Item `{{[{{{`
+### 1. Item `crates{ crate_id {items=[ { huskydata { reward {} } ] } }`
 If you're doing a basic item reward simply all you need to do is `type=item`.
 
 There is optional tags `overrideRewardName=<"string">` which allows you to give an item given a different name, `overrideCount=<int>` which allows you to give more than one of that item, `treatAsSingle=true` allows you to still have the original grammar for the item just stating the item name and not the number given.
 
 Close the brace `}` when you're finished on the next line.
-### 2. Command `{{[{{{`
+### 2. Command `crates{ crate_id{ items=[ { huskydata { reward {} } ] } }`
 There are two requirements for a command:
 1. `command="<valid sponge command> %p <item (if necessary)> <number of items (not necessary if 1)>"` 
 3. `type=command` 
@@ -93,7 +93,7 @@ Secondly the optional field `treatAsSingle=true` allows you to still have the or
 
 Lastly you'll need to close the brace `}` on the next line.
 
-### Weight (Probability) `{{[{{`
+### Weight (Probability) `crates{ crate_id{ items=[ { huskydata {} ] } }`
 `weight=<decimal number>`
 
 This determines the probability of a player getting an item in a crate, this is so you can make items that are naturally more rare harder to get from the crate. 
@@ -103,7 +103,7 @@ This determines the probability of a player getting an item in a crate, this is 
 Lastly close the brace `}` on the next line
 ***
 
-### NBT Tags `{{[{`
+### NBT Tags `crates{ crate_id{ items=[ {} ] } }`
 ```
 nbt {
     your_fancy_tag {
@@ -114,11 +114,11 @@ nbt {
 
 To use NBT tags with husky crates simply put all the necessary tags in the proper format either being strings, integers, doubles, floats, ids, etc.
 
-### ID `{{[{`
+### ID `crates{ crate_id{ items=[ {} ] } }`
 `id="minecraft:<item>"` or `id="<plugin>:<item>"`
 
 Give the item the proper identifier so that the plugin can properly give the user an item. If its a dud item, its common to just give `minecraft:dirt`
-### Lore `{{[{`
+### Lore `crates{ crate_id{ items=[ {} ] } }`
 ```
 lore=[
 "<some text describing the item>"
@@ -127,7 +127,7 @@ lore=[
 
 Lore describes the item the user gets showing in the tooltip/hint when hovering over the item in the menu. Lore is completely optional. Because lore is an array `[]` you can have multiple lines, they must be inside their own quotes. Make sure you close your bracket at the end otherwise you'll get a mean error.
 
-### Enchants `{{[{`
+### Enchants `crates{ crate_id{ items=[ {} ] } }`
 
 ```
 enchants {
@@ -137,7 +137,7 @@ enchants {
 
 Simply put, place this in any item you want enchanted with the type of enchantment and the level. Of course, this is optional.
 
-### Name `{{[{`
+### Name `crates{ crate_id{ items=[ {} ] } }`
 `name="<item name>"`
 
 Simply give the item a name, you can use color codes using the & symbol to color the names in the game log. Close your brace `}` after this like
@@ -146,29 +146,29 @@ Simply give the item a name, you can use color codes using the & symbol to color
 
 When closing a crate make sure you close the item array with a bracket `]`.
 
-### Name `{{`
+### Crate Display Name `crates{ crate_id{} }`
 `name="<crate name>"`
 
 Give your crate its displayed name, here you can give them colors using `&` symbol.
 
 *Note: Anywhere inside {{ you can place lang options in case you want crate specific reward messages or no key messages.*
 
-## Crate Options `{{`
+## Crate Options `crates{ crate_id{} }`
 Crates have many options including: keyID, particle1, particle2, spinnerOptions, type.
 
 `options {`
 Add this after name to add any options.
-### KeyID `{{{`
+### KeyID `crates{ crate_id{ options{} } }`
 `keyID="minecraft:<item>"` or `keyID="<plugin>:<item>"`
 
 Change the item given to the player to open this crate.
 
-### CrateBlockID `{{{`
+### CrateBlockID `crates{ crate_id{ options{} } }`
 `crateBlockID="minecraft:<Block>"`
 
 Changes the valid block for a crate to be placed with.
 
-### Particle Colors `{{{`
+### Particle Colors `crates{ crate_id{ options{} } }`
 ```
 particle1 {
     color=[
@@ -188,7 +188,7 @@ particle2 {
 
 Use this option to change the colors of the particles, minecraft only supports RGB colors, [click here to use the color picker](https://www.google.com/search?q=rgb+color+picker). Take the numbers from google and replace them in order.
 
-### Spinner Options `{{{`
+### Spinner Options `crates{ crate_id{ spinnerOptions{} } }`
 
 ```
 spinnerOptions {
@@ -205,7 +205,7 @@ maxClickModifier and minClickModifier can allow your number of clicks to be rand
 
 **If you did an option make sure you close your brace `}` before type.**
 
-### Crate Types `{{`
+### Crate Types `crates{ crate_id{} }`
 `type=<view>`
 
 There are two view types, `spinner` and the `roulette` view.
