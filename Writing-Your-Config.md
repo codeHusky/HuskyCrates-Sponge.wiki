@@ -51,7 +51,7 @@ Message to the character to tell them they don't have a key for the specific cra
 Check our [Known Issues page](https://github.com/codeHusky/HuskyCrates-Sponge/wiki/Known-Issues) to know of any common issues before they become an issue for you!
 
 Your first line in the config is always going to be `crates {`. This basically tells the parser that its looking at a HuskyCrates Config.
-Your next line will include the name of your crate `<name of crate> {`. You can have as many crates as you want, which include as many items as you want inside of them with their own configurations.
+Your next line will include the identifier of your crate `<crate id> {`. You can have as many crates as you want, which include as many items as you want inside of them with their own configurations.
 ### **Items** `crates{ crate_id {items=[] } }`
 Your item is an array; therefore, you must have `[]` between your lines. To initialize items for your crate, on the next line 
 ```
