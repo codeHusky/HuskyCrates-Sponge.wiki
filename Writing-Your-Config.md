@@ -52,7 +52,7 @@ Check our [Known Issues page](https://github.com/codeHusky/HuskyCrates-Sponge/wi
 
 Your first line in the config is always going to be `crates {`. This basically tells the parser that its looking at a HuskyCrates Config.
 Your next line will include the name of your crate `<name of crate> {`. You can have as many crates as you want, which include as many items as you want inside of them with their own configurations.
-# **Items** `crates{ crate_id {items=[] } }`
+### **Items** `crates{ crate_id {items=[] } }`
 Your item is an array; therefore, you must have `[]` between your lines. To initialize items for your crate, on the next line 
 ```
 items=[ 
@@ -72,7 +72,7 @@ This is *absolutely necessary* to run your configs under version 1. Each item mu
 
 This is an optional item value for damage.
 
-## **Huskydata** `crates{ crate_id{ items=[ {} ] } }`
+### **Huskydata** `crates{ crate_id{ items=[ {} ] } }`
 ```
 huskydata {
     reward {
@@ -153,7 +153,7 @@ Give your crate its displayed name, here you can give them colors using `&` symb
 
 *Note: Anywhere inside {{ you can place lang options in case you want crate specific reward messages or no key messages.*
 
-## Crate Options `crates{ crate_id{} }`
+### Crate Options `crates{ crate_id{} }`
 Crates have many options including: keyID, particle1, particle2, spinnerOptions, type.
 
 `options {`
