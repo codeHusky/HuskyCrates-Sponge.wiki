@@ -1,4 +1,4 @@
-`Up to date for Version 1.3.0`
+`Up to date for Version 1.4.0`
 
 ### Inventory Tweaks Dupe
 
