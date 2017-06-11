@@ -1,8 +1,35 @@
 <img src="http://i.imgur.com/ZRN1RVN.png">
 
-`Up to date for Version 1.3.0`
+`Up to date for Version 1.4.0` This will get cleaned up soon ;3
 
-# **New features in the 1.2.0 configs**
+# **New features with 1.4.0 configs**
+1. **New Crate views!**
+
+`Instant` - Is an instant reward "view", its not exactly a view because other than receiving the item the only thing that pops up is the reward message.
+
+`Simple` - Basically Instant view but with a short GUI to display the item you won, it looks similar to Roulette view.
+
+Remember, crate views are at the bottom of every crate.
+
+2. **New lang{} Options!**
+
+In addition to #1 in the 1.2.0 update you can now place `%prefix%` inside of your messages to display the prefix, this is now a requirement for your prefix to be displayed. If your `prefix=` has a space at the end you *do not* have a space after `%prefix%` in your message or vice versa.
+
+Additional lang{} options for newly implemented virtual keys are as follows:
+
+```
+***AWAITING NAMES AND EDIT***
+```
+
+3. **Free Crates!**
+
+A new option for crates to be used without keys. Place `freeCrate=true` inside of crate options. In addition its *highly* suggested that you use `freeCrateDelay=<seconds>`, in case you didn't want people to abuse the crates. For instance you only wanted your players to open these crates once per day you set your time to 86400.
+
+4. **Announcements!**
+
+To activate your rewardAnnounceMessage in your lang options, simply place `announce=true` inside of `huskydata { reward {}}`. At the moment you're only able to activate this per item.
+
+# **New features with 1.2.0 configs**
 1. Where applicable, capital letters result in formatted text, lowercase have the formatting characters stripped resulting in plain white text. Options include:
 ```
 %a - "a" or "an" depending on reward grammar
@@ -81,7 +108,7 @@ huskydata {
 ### 1. Item `crates{ crate_id {items=[ { huskydata { reward {} } ] } }`
 If you're doing a basic item reward simply all you need to do is `type=item`.
 
-There is optional tags `overrideRewardName=<"string">` which allows you to give an item given a different name, `overrideCount=<int>` which allows you to give more than one of that item, `treatAsSingle=true` allows you to still have the original grammar for the item just stating the item name and not the number given.
+There is optional tags `overrideRewardName=<"string">` which allows you to give an item given a different name, `overrideCount=<int>` which allows you to give more than one of that item, `treatAsSingle=true` allows you to still have the original grammar for the item just stating the item name and not the number given, `announce=true` allows you to utilize custom announcement messages for this specific item.
 
 Close the brace `}` when you're finished on the next line.
 ### 2. Command `crates{ crate_id{ items=[ { huskydata { reward {} } ] } }`
@@ -89,7 +116,24 @@ There are two requirements for a command:
 1. `command="<valid sponge command> %p <item (if necessary)> <number of items (not necessary if 1)>"` 
 3. `type=command` 
 
-Secondly the optional field `treatAsSingle=true` allows you to still have the original grammar for the item just stating the item name and not the number given, in addition you can use `overrideRewardName=<"string">` to use a name other than the default item name.
+Secondly the optional field `treatAsSingle=true` allows you to still have the original grammar for the item just stating the item name and not the number given, in addition you can use `overrideRewardName=<"string">` to use a name other than the default reward name inside the crate, `announce=true` allows you to utilize custom announcement messages for this specific item.
+
+### Optional: overrideItem `crates{ crate_id{ items=[ { huskydata { reward { overrideItem {} } } ] } }`
+
+If you want your item to be displayed as something else inside your crate use overrideItem. It has the same format as the area outside of huskydata, for example:
+
+```
+overrideItem {
+    id="minecraft:diamond"
+    count=1
+    name="HuskyCrate Diamonds"
+    lore=[
+        "Some cool diamonds"
+    ]
+}
+```
+
+***
 
 Lastly you'll need to close the brace `}` on the next line.
 
@@ -101,7 +145,6 @@ This determines the probability of a player getting an item in a crate, this is 
 *Note: This is a possible location for lang if you want to give a single item its own reward messages.*
 
 Lastly close the brace `}` on the next line
-***
 
 ### NBT Tags `crates{ crate_id{ items=[ {} ] } }`
 ```
