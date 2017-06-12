@@ -8,7 +8,7 @@ To familiarize yourself with how HuskyCrates' features first check out the [foru
 <img src="http://i.imgur.com/ZRN1RVN.png">
 
 ## Overview
-HuskyCrates are placed by the owner or players with permissions in set places, players are given keys which allow them to access to specific crates. With a key in hand a crate can be opened, here you will find the spinner view which scrolls through the items inside the crate. Depending on the weight (probability of receiving) of the item the player has a higher chance of getting something with a weight that is greater in value.
+HuskyCrates are placed by those with proper permissions, which include a multitude of vanilla minecraft items and plugin items. With a key in hand or virtual key in bank, a crate can be opened multiple ways instantly, quickly (simple), spinner, and roulette. Depending on the weight (probability of receiving) of the item the player has a higher chance of getting something with a weight that is greater in value.
 
 Items can range from vanilla Minecraft items to items in plugins, *one important thing to note: not all items have been tested with HuskyCrates*, if you discover a plugin or item not playing nicely with HuskyCrates please report to codeHusky (Loki) on the forum or the Discord for more real time help. Items can be given through commands or as just an item, any vanilla minecraft item can be given either way; however, any plugin item must be given through a command. Items can also have overridden names and lore describing the item.
 
