@@ -1,4 +1,4 @@
-`Up to date for Version 1.3.0`
+`Up to date for Version 1.4.0`
 # HuskyCrates Commands
 
 - `/crate chest <id> [player]`
@@ -12,6 +12,18 @@
 - `/crate keyAll <id> <amount>`
   - Gives keys to everyone on the server
   - Permission: `huskycrates.keyAll`
+
+- `/crate vKey <id> [player] [count]`
+  - Gives virtual keys to specific players
+  - Permission: `huskycrates.vKey`
+
+- `/crate vKeyAll <id> [count]`
+  - Gives virtual keys to everyone on the server
+  - Permission: `huskycrates.vKeyAll`
+
+- `/crate keybal [player]`
+  - Gives key holdings of specific players
+  - Permission: `huskycrates.keybal`
 
 - `/crate wand <id>`
   - Gives you a wand, for use in turning entities into crates
