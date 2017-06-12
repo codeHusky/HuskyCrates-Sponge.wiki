@@ -17,9 +17,14 @@ In addition to #1 in the 1.2.0 update you can now place `%prefix%` inside of you
 
 Additional lang{} options for newly implemented virtual keys are as follows:
 
-```
-***AWAITING NAMES AND EDIT***
-```
+
+`withdrawInsufficient=<"">` When a player withdraws more from their virtual key bank than what they have. Can use `%amount%` & `%bal%`.
+
+`withdrawSuccess=<"">` When a player successfully withdraws from their virtual key bank. Can use `%amount%`.
+
+`depositSuccess=<"">` When a player deposits physical keys into their virtual key bank. Can use `%amount%`.
+
+`vkeyUseNotifier=<"">` Notifies the player that they used a virtual key from their bank and notifies them of their balance. Can use %bal%.
 
 3. **Free Crates!**
 
@@ -27,7 +32,7 @@ A new option for crates to be used without keys. Place `freeCrate=true` inside o
 
 4. **Announcements!**
 
-To activate your rewardAnnounceMessage in your lang options, simply place `announce=true` inside of `huskydata { reward {}}`. At the moment you're only able to activate this per item.
+To activate your `rewardAnnounceMessage` in your lang options, simply place `announce=true` inside of `huskydata { reward {}}`. At the moment you're only able to activate this per item.
 
 # **New features with 1.2.0 configs**
 1. Where applicable, capital letters result in formatted text, lowercase have the formatting characters stripped resulting in plain white text. Options include:
