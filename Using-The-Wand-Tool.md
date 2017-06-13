@@ -1,6 +1,6 @@
 # Using `/crate wand <id>`
 
-`Up to date for v1.3.0`
+`Up to date for v1.5.0`
 
 - Get the wand for your appropriate crate with `/crate wand <id>`
 <img src="http://i.imgur.com/IvtGm0X.png" width="400px"/>
