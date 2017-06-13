@@ -1,6 +1,6 @@
 <img src="http://i.imgur.com/ZRN1RVN.png">
 
-`Up to date for Version 1.4.0` This will get cleaned up soon ;3
+`Up to date for Version 1.5.0` This will get cleaned up soon ;3
 
 # **New features with 1.4.0 configs**
 1. **New Crate views!**
@@ -107,23 +107,18 @@ This is an optional item value for damage.
 ### **Huskydata** `crates{ crate_id{ items=[ {} ] } }`
 ```
 huskydata {
-    reward {
+    rewards=[
 ```
 **Inside husky data you have *two options* for rewards.** 
-### 1. Item `crates{ crate_id {items=[ { huskydata { reward {} } ] } }`
-If you're doing a basic item reward simply all you need to do is `type=item`.
-
-There is optional tags `overrideRewardName=<"string">` which allows you to give an item given a different name, `overrideCount=<int>` which allows you to give more than one of that item, `treatAsSingle=true` allows you to still have the original grammar for the item just stating the item name and not the number given, `announce=true` allows you to utilize custom announcement messages for this specific item.
-
+### 1. Item `crates{ crate_id {items=[ { huskydata { rewards=[{}] } ] } }`
 Close the brace `}` when you're finished on the next line.
-### 2. Command `crates{ crate_id{ items=[ { huskydata { reward {} } ] } }`
+
+### 2. Command `crates{ crate_id{ items=[ { huskydata { rewards=[{}] } ] } }`
 There are two requirements for a command:
 1. `command="<valid sponge command> %p <item (if necessary)> <number of items (not necessary if 1)>"` 
 3. `type=command` 
 
-Secondly the optional field `treatAsSingle=true` allows you to still have the original grammar for the item just stating the item name and not the number given, in addition you can use `overrideRewardName=<"string">` to use a name other than the default reward name inside the crate, `announce=true` allows you to utilize custom announcement messages for this specific item.
-
-### Optional: overrideItem `crates{ crate_id{ items=[ { huskydata { reward { overrideItem {} } } ] } }`
+### Optional: overrideItem `crates{ crate_id{ items=[ { huskydata { rewards=[ {overrideItem {}}] } } ] } }`
 
 If you want your item to be displayed as something else inside your crate use overrideItem. It has the same format as the area outside of huskydata, for example:
 
@@ -148,6 +143,12 @@ Lastly you'll need to close the brace `}` on the next line.
 This determines the probability of a player getting an item in a crate, this is so you can make items that are naturally more rare harder to get from the crate. 
 
 *Note: This is a possible location for lang if you want to give a single item its own reward messages.*
+
+### Optional: treatAsSingle `crates{ crate_id{ items=[ { huskydata {} } ] } }`
+Basically, in the situation where a number is being printed out where you don't want a number, putting `treatAsSingle=true` in your huskydata will change that "20" into an "a" or "an".
+
+### Optional: announce `crates{ crate_id{ items=[ { huskydata {} } ] } }`
+If you want this reward to be announced publicly for everyone on the server to see, typing `announce=true` in your huskydata will enable this feature. Customizing the message is up to your lang{}!
 
 Lastly close the brace `}` on the next line
 
