@@ -1,4 +1,4 @@
-`Updated for Version 1.5.0`
+`Up to date for Version 1.5.0`
 [Download for config example](https://drive.google.com/open?id=0B9SAShULWc5VeEoyeEIxUDdNNkk)
 
 Check our [Known Issues page](https://github.com/codeHusky/HuskyCrates-Sponge/wiki/Known-Issues) to know of any common issues before they become an issue for you!
