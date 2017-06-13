@@ -36,3 +36,6 @@
 
 - `huskycrates.tester`
   - Gives access to placing, breaking and infinite key usage.
+
+- `/hc`
+  - Prints out some version info.
