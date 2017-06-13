@@ -134,8 +134,8 @@ overrideItem {
 ```
 
 ***
-
-Lastly you'll need to close the brace `}` on the next line.
+Now close your brace `}` to end your reward. If you want multiple rewards, change your ending `}` into `},` and repeat this.
+When you're done, you'll need to close the bracket `]` on the next line.
 
 ### Weight (Probability) `crates{ crate_id{ items=[ { huskydata {} ] } }`
 `weight=<decimal number>`
