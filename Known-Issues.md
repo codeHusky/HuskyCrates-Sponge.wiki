@@ -6,7 +6,7 @@ At the moment any server running Inventory Tweaks will cause HuskyCrates to not 
 
 ### Config Encoding
 
-Make sure your configs are always being saved as UTF-8. The § symbol is often used for text formatting but will be turned into a � if the config is in the wrong encoding such as ANSI. We reccomend you avoid using § completely as it has caused other unreasoned issues and use & instead.
+Make sure your configs are always being saved as UTF-8. The `§` symbol is often used for text formatting but will be turned into a `�` if the config is in the wrong encoding such as ANSI. We reccomend you avoid using `§` completely as it has caused other unreasoned issues and use `&` instead.
 
 ### Special symbols in configs
 
