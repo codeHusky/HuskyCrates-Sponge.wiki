@@ -1,4 +1,4 @@
-`Updated for Version 1.3.0`
+`Updated for Version 1.5.0`
 [Download for config example](https://drive.google.com/open?id=0B9SAShULWc5VeEoyeEIxUDdNNkk)
 
 Check our [Known Issues page](https://github.com/codeHusky/HuskyCrates-Sponge/wiki/Known-Issues) to know of any common issues before they become an issue for you!
@@ -16,10 +16,10 @@ crates {
                         rewardAnnounceMessage="%p got a pretty neat %r from %c!"
                         rewardMessage="Holy crap its %a %r."
                     }
-                    reward {
-                        overrideRewardName="Secret Diamond Box"
+                    rewards {
                         type=item
                     }
+                    overrideRewardName="Secret Diamond Box"
                     weight=1000
                 }
                 id="minecraft:spawn_egg"
@@ -39,9 +39,9 @@ crates {
                 formatversion=1
                 huskydata {
                     reward {
-                        overrideRewardName=BLAM
                         type=item
                     }
+                    overrideRewardName=BLAM
                     weight=1
                 }
                 id="minecraft:planks"
@@ -56,9 +56,9 @@ crates {
                 huskydata {
                     reward {
                         command="crate key command %p"
-                        overrideRewardName="be a sore loser"
                         type=command
                     }
+                    overrideRewardName="be a sore loser"
                     weight=1
                 }
                 id="minecraft:stone"
