@@ -16,9 +16,11 @@ crates {
                         rewardAnnounceMessage="%p got a pretty neat %r from %c!"
                         rewardMessage="Holy crap its %a %r."
                     }
-                    rewards {
-                        type=item
-                    }
+                    rewards=[ 
+                        {
+                            type=item
+                        }
+                    ]
                     overrideRewardName="Secret Diamond Box"
                     weight=1000
                 }
@@ -38,9 +40,10 @@ crates {
                 damage=3
                 formatversion=1
                 huskydata {
-                    reward {
+                    rewards=[ 
+                        {
                         type=item
-                    }
+                    }]
                     overrideRewardName=BLAM
                     weight=1
                 }
@@ -54,10 +57,11 @@ crates {
                 count=3
                 formatversion=1
                 huskydata {
-                    reward {
+                    rewards=[ 
+                        {
                         command="crate key command %p"
                         type=command
-                    }
+                    }]
                     overrideRewardName="be a sore loser"
                     weight=1
                 }
@@ -71,11 +75,12 @@ crates {
                 count=4
                 formatversion=1
                 huskydata {
-                    reward {
+                    rewards=[ 
+                        {
                         command="say meh"
-                        overrideRewardName=trash
                         type=command
-                    }
+                    }]
+                    overrideRewardName=trash
                     weight=1
                 }
                 id="minecraft:dirt"
