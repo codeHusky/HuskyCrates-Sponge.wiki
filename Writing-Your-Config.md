@@ -32,7 +32,7 @@ A new option for crates to be used without keys. Place `freeCrate=true` inside o
 
 4. **Announcements!**
 
-To activate your `rewardAnnounceMessage` in your lang options, simply place `announce=true` inside of `huskydata { reward {}}`. At the moment you're only able to activate this per item.
+To activate your `rewardAnnounceMessage` in your lang options, simply place `announce=true` inside of `huskydata {}`. At the moment you're only able to activate this per item.
 
 # **New features with 1.2.0 configs**
 1. Where applicable, capital letters result in formatted text, lowercase have the formatting characters stripped resulting in plain white text. Options include:
