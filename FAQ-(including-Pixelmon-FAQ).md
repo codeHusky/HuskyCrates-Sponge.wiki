@@ -21,3 +21,6 @@ It's actually kind of simple.
       ... other item stuff like huskydata...
       ```
 4. Reference [this site](http://pixelmon.wikia.com/wiki/Available_Pok%C3%A9mon) for the numbers (e.g. the 006). Replacing "pokemon" with "shinypokemon" will give you the shiny version.
+
+# Can I make a Pokemon statue into a crate?
+Yes.
