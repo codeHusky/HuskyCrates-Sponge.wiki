@@ -1,41 +1,8 @@
 <img src="http://i.imgur.com/ZRN1RVN.png">
 
-`Up to date for Version 1.5.0` This will get cleaned up soon ;3
+`Up to date for Version 1.5.0` 
 
-# **New features with 1.4.0 configs**
-1. **New Crate views!**
-
-`Instant` - Is an instant reward "view", its not exactly a view because other than receiving the item the only thing that pops up is the reward message.
-
-`Simple` - Basically Instant view but with a short GUI to display the item you won, it looks similar to Roulette view.
-
-Remember, crate views are at the bottom of every crate.
-
-2. **New lang{} Options!**
-
-In addition to #1 in the 1.2.0 update you can now place `%prefix%` inside of your messages to display the prefix, this is now a requirement for your prefix to be displayed. If your `prefix=` has a space at the end you *do not* have a space after `%prefix%` in your message or vice versa.
-
-Additional lang{} options for newly implemented virtual keys are as follows:
-
-
-`withdrawInsufficient=<"">` When a player withdraws more from their virtual key bank than what they have. Can use `%amount%` & `%bal%`.
-
-`withdrawSuccess=<"">` When a player successfully withdraws from their virtual key bank. Can use `%amount%`.
-
-`depositSuccess=<"">` When a player deposits physical keys into their virtual key bank. Can use `%amount%`.
-
-`vkeyUseNotifier=<"">` Notifies the player that they used a virtual key from their bank and notifies them of their balance. Can use %bal%.
-
-3. **Free Crates!**
-
-A new option for crates to be used without keys. Place `freeCrate=true` inside of crate options. In addition its *highly* suggested that you use `freeCrateDelay=<seconds>`, in case you didn't want people to abuse the crates. For instance you only wanted your players to open these crates once per day you set your time to 86400.
-
-4. **Announcements!**
-
-To activate your `rewardAnnounceMessage` in your lang options, simply place `announce=true` inside of `huskydata {}`. At the moment you're only able to activate this per item.
-
-# **New features with 1.2.0 configs**
-1. Where applicable, capital letters result in formatted text, lowercase have the formatting characters stripped resulting in plain white text. Options include:
+Where applicable, capital letters result in formatted text, lowercase have the formatting characters stripped resulting in plain white text. Options include:
 ```
 %a - "a" or "an" depending on reward grammar
 %R / %r - Reward name
@@ -44,7 +11,7 @@ To activate your `rewardAnnounceMessage` in your lang options, simply place `ann
 %K / %k - Key name
 ```
 ***
-2. Lang options include overrides for the language used by default. The lang option can be used in three different places, over the whole entire plugin, inside an entire crate, or inside a specific item. If you wanted to have an entire crate to use custom lang but wanted a specific item to have its own, simply place the lang inside of huskydata and it will override the crate's. The three places langs can be placed are as shown: 
+Lang options include overrides for the language used by default. The lang option can be used in three different places, over the whole entire plugin, inside an entire crate, or inside a specific item. If you wanted to have an entire crate to use custom lang but wanted a specific item to have its own, simply place the lang inside of huskydata and it will override the crate's. The three places langs can be placed are as shown: 
 
 <img src="http://i.imgur.com/K3y2bgS.png">
 
