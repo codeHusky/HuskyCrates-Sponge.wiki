@@ -13,7 +13,7 @@
   - Gives keys to everyone on the server
   - Permission: `huskycrates.keyAll`
 
-- `/crate vKey <id> [player] [count]`
+- `/crate vKey <add/set/remove> <id> [player] [count]`
   - Gives virtual keys to specific players
   - Permission: `huskycrates.vKey`
 
