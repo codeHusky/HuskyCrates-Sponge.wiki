@@ -1,2 +1,2 @@
-# The Wiki has moved!
-[Click here.](https://huskycrates.readthedocs.io)
+
+[Click here for the wiki.](https://huskycrates.readthedocs.io)
